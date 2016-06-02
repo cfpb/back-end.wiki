@@ -1,1 +1,6 @@
-![product matrix](https://cloud.githubusercontent.com/assets/235397/14574206/2a7ca460-0328-11e6-8218-11949de49b2f.png)
+| Product | Content pages  |  API's |  HTML5 API Clients ("Single page apps") |  Traditional Web Apps |
+|---|---|---|---|---|
+| What to build  | Wagtail page types and templates  |  Django app using Django REST Framework |  The API (if needed) and Wagtail page type and template to host the client |  A standard models / forms / views-based Django app. Often calling internal/external API’s |
+| How to start  |   |   |   |   |
+| How to ship  |   |   |   |   |
+| How to change  |   |   |   |   |
